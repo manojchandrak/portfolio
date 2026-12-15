@@ -1,6 +1,6 @@
 export const personal = {
   name: "Manoj Chandra Kompalli",
-  title: "Senior Full Stack",
+  title: "Senior Software Engineer - Full Stack",
   tagline:
     "12+ years building scalable web and enterprise applications across government and higher education.",
   email: "iammanojchandra@gmail.com",
