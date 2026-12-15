@@ -129,7 +129,7 @@ function useRepoProjects(user: string): Project[] {
     fetch(`https://api.github.com/users/${user}/repos?per_page=100&sort=pushed`)
       .then((r) => (r.ok ? r.json() : Promise.reject()))
       .then((list: { name: string; description: string | null; language: string | null; html_url: string; pushed_at: string }[]) => {
-        const known = new Map(projects.map((p) => [p.url.toLowerCase(), p]));
+        const known = new Map(projects.map((p) => [(p.repo ?? p.url).toLowerCase(), p]));
         setRepos(
           [...list]
             .sort((a, b) => b.pushed_at.localeCompare(a.pushed_at))
