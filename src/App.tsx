@@ -47,7 +47,11 @@ function About() {
       <div className="container">
         <SectionHead label="About" title="Building for the web, end to end." />
         <Reveal>
-          <p className="about-text">{personal.summary}</p>
+          <div className="about-text">
+            {personal.summary.map((line) => (
+              <p key={line}>{line}</p>
+            ))}
+          </div>
         </Reveal>
       </div>
     </section>

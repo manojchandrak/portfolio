@@ -179,6 +179,14 @@
   color: var(--text-muted);
 }
 
+.about-text p {
+  margin: 0 0 20px;
+}
+
+.about-text p:last-child {
+  margin-bottom: 0;
+}
+
 /* Skills */
 .skill-row {
   display: grid;

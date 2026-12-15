@@ -8,16 +8,12 @@ export const personal = {
   linkedin: "https://linkedin.com/in/manojkompalli",
   github: "https://github.com/manojchandrak",
   resumeFile: "/portfolio/resume.pdf",
-  summary:
-    "Software engineer with over 12 years of experience in data integration, ETL and web application " +
-    "development for the federal government and universities. As a federal contractor at the U.S. Census " +
-    "Bureau for 3+ years, I led the move of a legacy SAS Imports and Exports trade application to a Vue.js " +
-    "single-page application backed by Python FastAPI REST services, converting SAS datasets into relational " +
-    "tables and models. At Old Dominion University, I integrated Ellucian Banner course and enrollment data " +
-    "with the ODU portal and the Online Virginia Network through REST and SOAP based APIs. Strong SQL and " +
-    "relational data modeling on PostgreSQL, Oracle and MySQL; hands-on with Vue.js and React front ends, " +
-    "Python (FastAPI), Laravel and Java microservices, Docker, CI/CD, AWS (ECS, Lambda, API Gateway, RDS, S3), " +
-    "OpenAPI/Swagger documented APIs, Okta SSO and OAuth2, in Agile teams.",
+  summary: [
+    "Software engineer with 12+ years in data integration, ETL and web development for the federal government and universities.",
+    "At the U.S. Census Bureau, I led the move of a legacy SAS trade application to a Vue.js single-page app backed by Python FastAPI services.",
+    "At Old Dominion University, I integrated Ellucian Banner course and enrollment data with the ODU portal through REST and SOAP APIs.",
+    "Strong in SQL and data modeling, Vue.js and React, Python, Laravel and Java, Docker, CI/CD and AWS.",
+  ],
 };
 
 export const skillGroups = [
