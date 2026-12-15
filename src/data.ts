@@ -72,7 +72,7 @@ export const experience: ExperienceEntry[] = [
   {
     role: "Senior Software Engineer",
     company: "Qualtryx LLC — Federal Contractor, U.S. Census Bureau",
-    period: "Mar 2023 – Oct 2026",
+    period: "Mar 2023 – Present",
     highlights: [
       "Led the modernization of legacy SAS applications into secure, scalable web applications, starting in 2023 with the move of internal trade applications from SAS to Laravel and Vue.js, working with analysts and business stakeholders to turn long-standing SAS logic into maintainable, tested application features.",
       "Modernized the federal Imports and Exports trade application from SAS into a Vue.js single-page application on containerized services; moved AG Grid dashboards from client-side to server-side data loading, cutting initial load time by about 80% on large datasets.",
