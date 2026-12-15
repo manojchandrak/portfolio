@@ -122,6 +122,8 @@ function Experience() {
   );
 }
 
+const PINNED_PROJECT = "Chess Game Analyzer";
+
 /** Every public repo of the GitHub user, newest push first, merged with the hand-written details in data.ts. */
 function useRepoProjects(user: string): Project[] {
   const [repos, setRepos] = useState<Project[]>(projects);
@@ -133,7 +135,8 @@ function useRepoProjects(user: string): Project[] {
         setRepos(
           [...list]
             .sort((a, b) => b.pushed_at.localeCompare(a.pushed_at))
-            .map((r) => known.get(r.html_url.toLowerCase()) ?? { name: r.name, description: r.description ?? "", tech: r.language ?? "", url: r.html_url }),
+            .map((r) => known.get(r.html_url.toLowerCase()) ?? { name: r.name, description: r.description ?? "", tech: r.language ?? "", url: r.html_url })
+            .sort((a, b) => Number(b.name === PINNED_PROJECT) - Number(a.name === PINNED_PROJECT)),
         );
       })
       .catch(() => {});

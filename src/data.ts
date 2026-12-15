@@ -1,6 +1,6 @@
 export const personal = {
   name: "Manoj Chandra Kompalli",
-  title: "Senior Software Engineer · Full-Stack & Data Integration",
+  title: "Senior Full Stack",
   tagline:
     "12+ years building scalable web and enterprise applications across government and higher education.",
   email: "iammanojchandra@gmail.com",
@@ -147,15 +147,6 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    name: "job-agent",
-    description:
-      "A CLI that fetches job listings across RemoteOK, WeWorkRemotely, The Muse, Adzuna, Greenhouse, and Lever, " +
-      "filters them against a personal profile, tracks application status, and autofills Greenhouse/Lever " +
-      "application forms — plus cross-checks companies against H-1B sponsorship history.",
-    tech: "TypeScript, Node.js, Playwright",
-    url: "https://github.com/manojchandrak/job-agent",
-  },
-  {
     name: "Chess Game Analyzer",
     description:
       "Free web app (mychessanalyzer.com) that reviews Lichess and Chess.com games with Stockfish in the browser. " +
@@ -164,6 +155,15 @@ export const projects: Project[] = [
     tech: "TypeScript, React, Vite, Stockfish (WASM), Supabase",
     url: "https://mychessanalyzer.com",
     repo: "https://github.com/manojchandrak/chess-analyzer",
+  },
+  {
+    name: "job-agent",
+    description:
+      "A CLI that fetches job listings across RemoteOK, WeWorkRemotely, The Muse, Adzuna, Greenhouse, and Lever, " +
+      "filters them against a personal profile, tracks application status, and autofills Greenhouse/Lever " +
+      "application forms — plus cross-checks companies against H-1B sponsorship history.",
+    tech: "TypeScript, Node.js, Playwright",
+    url: "https://github.com/manojchandrak/job-agent",
   },
   {
     name: "PlaceDetectorREST",
